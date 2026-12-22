@@ -1,3 +1,29 @@
+## crx_kinematics (jazzy) - 1.1.0-1
+
+The packages in the `crx_kinematics` repository were released into the `jazzy` distro by running `/usr/bin/bloom-release --rosdistro jazzy crx_kinematics` on `Tue, 22 Dec 2026 11:37:14 -0000`
+
+The `crx_kinematics` package was released.
+
+These packages were explicitly ignored:
+- `crx_kinematics_py`
+
+Version of package(s) in repository `crx_kinematics`:
+
+- upstream repository: https://github.com/danielcranston/crx_kinematics.git
+- release repository: https://github.com/ros2-gbp/crx_kinematics-release.git
+- rosdistro version: `1.0.0-1`
+- old version: `1.0.0-2`
+- new version: `1.1.0-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.2`
+- catkin_pkg version: `1.1.0`
+- rosdep version: `0.26.0`
+- rosdistro version: `1.0.1`
+- vcstools version: `0.1.42`
+
+
 ## crx_kinematics (rolling) - 1.1.0-1
 
 The packages in the `crx_kinematics` repository were released into the `rolling` distro by running `/usr/bin/bloom-release --rosdistro rolling crx_kinematics` on `Tue, 22 Dec 2026 11:30:11 -0000`
