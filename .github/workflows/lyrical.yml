@@ -1,4 +1,4 @@
-name: Kilted
+name: Lyrical
 
 on:
   push:
@@ -12,4 +12,4 @@ jobs:
   build_and_test:
     uses: ./.github/workflows/ros-ci.yml
     with:
-      docker_image: ros:kilted-ros-base
+      docker_image: ros:lyrical-ros-base
